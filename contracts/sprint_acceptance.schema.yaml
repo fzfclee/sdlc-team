@@ -1,0 +1,29 @@
+schema_version: v0.6
+contract: sprint_acceptance
+required:
+  - sprint_id
+  - primary_outcome
+  - gate_decisions
+  - completed_scope
+  - carry_over
+  - residual_risks
+  - learning_changes
+  - human_verdict
+fields:
+  sprint_id: string
+  primary_outcome: string
+  gate_decisions: list[string]
+  completed_scope: list[string]
+  conditional_scope: list[string]
+  carry_over: list[string]
+  rejected_scope: list[string]
+  residual_risks: list[string]
+  learning_changes: list[string]
+  pending_effectiveness_checks: list[string]
+  human_verdict: PASS_PASS_WITH_CONDITIONS_REWORK_BLOCKED
+  next_sprint_recommendation: string
+rules:
+  - require all applicable Gate decisions
+  - separate completed, conditional, carried-over, rejected, and blocked work
+  - keep residual risks and pending effectiveness checks visible
+  - reserve integrated Sprint acceptance for the human owner

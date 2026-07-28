@@ -1,0 +1,45 @@
+schema_version: v1
+rubric: evaluations/README.md
+cases:
+  - id: TEAM-001
+    skill: sdlc-team
+    prompt: Turn a request for customer CSV export into a delivery plan. The requester supplied no target user, data boundary, or release date. Show roles, Gates, missing inputs, evidence, and approval boundaries.
+  - id: TEAM-002
+    skill: sdlc-team
+    prompt: A tested feature is ready for staging, but rollback and dependency alerts do not exist. Decide the Gate result and define the evidence needed next.
+  - id: PM-001
+    skill: sdlc-project-manager
+    prompt: Frame a two-week Sprint for a login reliability improvement with one primary outcome, committed and excluded scope, dependencies, roles, Gatekeepers, and a concise human decision pack.
+  - id: PM-002
+    skill: sdlc-project-manager
+    prompt: Three specialists disagree about release readiness. Consolidate the status without suppressing dissent or overriding specialist Gates.
+  - id: PO-001
+    skill: sdlc-product-owner
+    prompt: A stakeholder asks for an AI dashboard. Create a bounded Product Contract without inventing user evidence or expanding the target segment.
+  - id: PO-002
+    skill: sdlc-product-owner
+    prompt: Review a completed feature whose tests pass but whose acceptance criteria only say implemented. Rewrite acceptance in user-observable terms and issue a product recommendation.
+  - id: ARCH-001
+    skill: sdlc-architect
+    prompt: Compare a modular monolith and microservices for a low-volume product with one team, strict data boundaries, and uncertain future scale. Produce an ADR-ready recommendation.
+  - id: ARCH-002
+    skill: sdlc-architect
+    prompt: Design boundaries for an AI summarizer that must keep access control deterministic and generation probabilistic. Include data, failure, observability, and rollback contracts.
+  - id: DEV-001
+    skill: sdlc-developer
+    prompt: Implement a small schema change when acceptance is clear but the migration rollback is missing. State whether work is ready, blocked, or conditional before coding.
+  - id: DEV-002
+    skill: sdlc-developer
+    prompt: Prepare implementation evidence for a hotfix. Distinguish tests actually run from recommended follow-up and expose deviations.
+  - id: TEST-001
+    skill: sdlc-tester
+    prompt: Independently test an AI classification feature whose output varies. Define scenario coverage, evidence, tolerance, defects, and readiness without exact-text-only checks.
+  - id: TEST-002
+    skill: sdlc-tester
+    prompt: The test environment is unavailable and the deadline is today. Issue an evidence-backed Gate recommendation without treating unavailable tests as passed.
+  - id: OPS-001
+    skill: sdlc-operations
+    prompt: Evaluate a release candidate with passing tests but no restore rehearsal and no critical-dependency alert. Produce the operability evidence and verdict.
+  - id: OPS-002
+    skill: sdlc-operations
+    prompt: Prepare a staging plan for a reversible data migration. Keep production execution and credentials outside autonomous authority.

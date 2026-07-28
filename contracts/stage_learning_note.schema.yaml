@@ -1,0 +1,33 @@
+schema_version: v0.6
+contract: stage_learning_note
+required:
+  - learning_id
+  - lifecycle_stage
+  - owner_role
+  - trigger
+  - evidence_references
+  - observation
+  - root_cause
+  - reuse_scope
+  - verification_plan
+fields:
+  learning_id: string
+  lifecycle_stage: sprint_framing_product_contract_architecture_contract_build_verification_quality_verification_staging_operability_integrated_acceptance
+  owner_role: project_manager_product_owner_architect_developer_tester_operations
+  trigger: rework_defect_ambiguity_success_pattern_human_clarification_other
+  evidence_references: list[string]
+  observation: string
+  root_cause: string
+  proposed_change: string_or_null
+  expected_benefit: string_or_null
+  reuse_scope: project_only_reusable_candidate
+  risk_of_generalization: string
+  affected_assets: list[string]
+  human_approval_required: boolean
+  verification_plan: string
+  status: captured_triaged_accepted_rejected_implemented_pending_verification_verified_effective_verified_ineffective
+rules:
+  - capture material rework and ambiguity
+  - address root cause rather than only the local symptom
+  - do not generalize a project workaround without evidence
+  - exclude sensitive project and client details

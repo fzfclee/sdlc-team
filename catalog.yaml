@@ -1,0 +1,33 @@
+schema_version: v1
+package: sdlc-team
+version: v0.6.0
+skill_count: 7
+skills:
+  - name: sdlc-team
+    role: orchestrator
+    use_when: Coordinate a product increment across delivery stages and independent Gates.
+    source: skills/sdlc-team/SKILL.md
+  - name: sdlc-project-manager
+    role: project_manager
+    use_when: Frame delivery, dispatch roles, manage dependencies, and consolidate evidence and decisions.
+    source: skills/sdlc-project-manager/SKILL.md
+  - name: sdlc-product-owner
+    role: product_owner
+    use_when: Clarify user value, scope, priority, acceptance intent, and product evidence.
+    source: skills/sdlc-product-owner/SKILL.md
+  - name: sdlc-architect
+    role: architect
+    use_when: Define system boundaries, contracts, NFRs, trade-offs, and technical risk.
+    source: skills/sdlc-architect/SKILL.md
+  - name: sdlc-developer
+    role: developer
+    use_when: Implement an approved change with tests, deviations, and execution evidence.
+    source: skills/sdlc-developer/SKILL.md
+  - name: sdlc-tester
+    role: tester
+    use_when: Independently verify acceptance, regression, failure modes, and residual risk.
+    source: skills/sdlc-tester/SKILL.md
+  - name: sdlc-operations
+    role: operations
+    use_when: Prepare staging, deployment, rollback, observability, backup, and run readiness.
+    source: skills/sdlc-operations/SKILL.md

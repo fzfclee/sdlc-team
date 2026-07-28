@@ -1,0 +1,4 @@
+interface:
+  display_name: "SDLC Tester"
+  short_description: "Independently verify readiness and residual risk"
+  default_prompt: "Use $sdlc-tester to independently verify this increment and issue an evidence-backed readiness recommendation."

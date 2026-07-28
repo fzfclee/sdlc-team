@@ -1,0 +1,40 @@
+schema_version: v0.6
+contract: evidence_package
+required:
+  - task_id
+  - lifecycle_stage
+  - owner_role
+  - status
+  - deliverables
+  - verification
+  - deviations
+  - risks
+  - human_decision_required
+fields:
+  task_id: string
+  lifecycle_stage: sprint_framing_product_contract_architecture_contract_build_verification_quality_verification_staging_operability_integrated_acceptance
+  owner_role: project_manager_product_owner_architect_developer_tester_operations
+  status: completed_partially_completed_blocked_failed_cancelled
+  summary: string
+  deliverables: list[object]
+  changed_files: list[string]
+  verification:
+    type: list[object]
+    object_fields:
+      check: string
+      result: passed_failed_not_run_blocked_not_applicable
+      evidence: string
+  defects_or_gaps: list[object]
+  deviations: list[string]
+  assumptions: list[string]
+  risks: list[string]
+  skill_invocation_records: list[string]
+  stage_learning_note: string
+  human_decision_required: boolean
+  decision_request: string_or_null
+  recommended_next_step: string
+rules:
+  - report actual execution rather than intended execution
+  - never represent not_run or blocked as passed
+  - keep deviations and known limitations explicit
+  - exclude credentials and sensitive data

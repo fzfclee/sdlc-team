@@ -1,0 +1,4 @@
+interface:
+  display_name: "SDLC Architect"
+  short_description: "Define architecture, contracts, and technical risk"
+  default_prompt: "Use $sdlc-architect to create the smallest implementable Architecture Contract for this approved product increment."

@@ -1,0 +1,38 @@
+schema_version: v0.6
+contract: skill_invocation_record
+required:
+  - invocation_id
+  - lifecycle_stage
+  - owner_role
+  - task_id
+  - skill_name
+  - trigger_or_evidence_gap
+  - selection_rationale
+  - output_reference
+  - evidence_created
+  - limitations
+  - decision_impact
+fields:
+  invocation_id: string
+  lifecycle_stage: sprint_framing_product_contract_architecture_contract_build_verification_quality_verification_staging_operability_integrated_acceptance
+  owner_role: project_manager_product_owner_architect_developer_tester_operations
+  task_id: string
+  skill_source: core_role_local_installed_public_method_project_specific_authoritative_source
+  skill_name: string
+  skill_version_or_fingerprint: string_or_null
+  trigger_or_evidence_gap: string
+  selection_rationale: string
+  candidate_alternatives: list[string]
+  inputs_used: list[string]
+  input_sensitivity: public_internal_confidential_restricted
+  acceptance_criteria_references: list[string]
+  output_reference: string_or_null
+  evidence_created: list[string]
+  limitations: list[string]
+  decision_impact: changed_output_confirmed_direction_no_material_change_exposed_gap
+  reusable_learning: string
+rules:
+  - use the smallest justified skill set
+  - do not select a skill merely because it is available
+  - never copy private skill bodies, hidden prompts, or proprietary scoring into project records
+  - do not replace code, tests, deployment, security, or user evidence with a method output

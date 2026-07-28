@@ -1,0 +1,38 @@
+schema_version: v0.6
+contract: gate_decision
+verdicts:
+  - PASS
+  - PASS WITH CONDITIONS
+  - REWORK
+  - BLOCKED
+required:
+  - gate_id
+  - lifecycle_stage
+  - stage_owner
+  - gatekeeper
+  - verdict
+  - evidence_reviewed
+  - rationale
+  - residual_risk
+  - next_action
+fields:
+  gate_id: string
+  sprint_id: string
+  lifecycle_stage: sprint_framing_product_contract_architecture_contract_build_verification_quality_verification_staging_operability_integrated_acceptance
+  stage_owner: project_manager_product_owner_architect_developer_tester_operations
+  gatekeeper: project_manager_product_owner_architect_developer_tester_operations_human_owner
+  verdict: PASS_PASS_WITH_CONDITIONS_REWORK_BLOCKED
+  evidence_reviewed: list[string]
+  criteria_results: list[object]
+  rationale: string
+  residual_risk: list[string]
+  conditions: list[object]
+  human_approval_required: boolean
+  next_action: string
+  next_stage: string_or_null
+rules:
+  - the Stage Owner and Gatekeeper must differ
+  - PASS requires required evidence rather than role opinion
+  - PASS WITH CONDITIONS requires explicit conditions, owner, and review point
+  - REWORK returns work to a defined owner and criterion
+  - BLOCKED identifies the missing input, authority, environment, or dependency

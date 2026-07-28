@@ -1,0 +1,42 @@
+schema_version: v0.6
+contract: sprint_charter
+required:
+  - sprint_id
+  - start_date
+  - end_date
+  - primary_outcome
+  - committed_scope
+  - excluded_scope
+  - acceptance_evidence
+  - human_approval_points
+fields:
+  sprint_id: string
+  start_date: date
+  end_date: date
+  primary_outcome: string
+  product_context: string
+  source_of_truth_paths: list[string]
+  committed_scope: list[string]
+  stretch_scope: list[string]
+  excluded_scope: list[string]
+  acceptance_evidence:
+    type: list[object]
+    object_fields:
+      outcome: string
+      evidence_required: string
+      accountable_role: project_manager_product_owner_architect_developer_tester_operations
+  dependencies:
+    type: list[object]
+    object_fields:
+      dependency: string
+      owner: string
+      needed_by: date_or_string
+      status: planned_ready_blocked_resolved
+  risks: list[object]
+  human_approval_points: list[string]
+  definition_of_done: list[string]
+rules:
+  - define one primary outcome rather than a feature inventory
+  - expose unresolved blockers before commitment
+  - require observable acceptance evidence
+  - keep external, production, security, privacy, legal, and material-cost approvals explicit

@@ -1,0 +1,4 @@
+interface:
+  display_name: "SDLC Operations"
+  short_description: "Prepare deployment, rollback, and run readiness"
+  default_prompt: "Use $sdlc-operations to evaluate this release candidate's staging, rollback, observability, and run readiness without releasing to production."

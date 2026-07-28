@@ -1,0 +1,40 @@
+schema_version: v0.6
+contract: task_packet
+required:
+  - task_id
+  - sprint_id
+  - lifecycle_stage
+  - objective
+  - owner_role
+  - gatekeeper_role
+  - scope
+  - deliverables
+  - acceptance_criteria
+  - evidence_required
+  - prohibited_actions
+fields:
+  task_id: string
+  sprint_id: string
+  lifecycle_stage: sprint_framing_product_contract_architecture_contract_build_verification_quality_verification_staging_operability_integrated_acceptance
+  objective: string
+  owner_role: project_manager_product_owner_architect_developer_tester_operations
+  gatekeeper_role: project_manager_product_owner_architect_developer_tester_operations_human_owner
+  inputs: list[string]
+  source_of_truth_paths: list[string]
+  scope:
+    in: list[string]
+    out: list[string]
+  deliverables: list[string]
+  acceptance_criteria: list[string]
+  constraints: list[string]
+  dependencies: list[string]
+  allowed_actions: list[string]
+  prohibited_actions: list[string]
+  evidence_required: list[string]
+  human_approval_required: list[string]
+  status: planned_in_progress_blocked_completed_cancelled
+rules:
+  - describe the result rather than only the activity
+  - keep scope_out explicit
+  - use a Gatekeeper different from the Stage Owner
+  - mark missing decision-critical input as blocked instead of inventing completion

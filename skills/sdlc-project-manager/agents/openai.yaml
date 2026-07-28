@@ -1,0 +1,4 @@
+interface:
+  display_name: "SDLC Project Manager"
+  short_description: "Plan, dispatch, gate, and consolidate delivery"
+  default_prompt: "Use $sdlc-project-manager to frame this Sprint, assign accountable roles, expose risks, and consolidate the decisions I need to make."

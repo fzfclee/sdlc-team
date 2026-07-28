@@ -1,0 +1,4 @@
+interface:
+  display_name: "SDLC Team"
+  short_description: "Coordinate evidence-gated software delivery"
+  default_prompt: "Use $sdlc-team to turn this product objective into a Stage-Gated delivery plan with clear roles, evidence, and approval boundaries."

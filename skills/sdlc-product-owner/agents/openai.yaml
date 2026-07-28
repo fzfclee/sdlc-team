@@ -1,0 +1,4 @@
+interface:
+  display_name: "SDLC Product Owner"
+  short_description: "Define product value, scope, and acceptance"
+  default_prompt: "Use $sdlc-product-owner to turn this idea into a bounded Product Contract with user-observable acceptance evidence."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "SDLC Developer"
+  short_description: "Implement small safe changes with evidence"
+  default_prompt: "Use $sdlc-developer to implement this approved Task Packet with focused tests, actual check results, and explicit deviations."

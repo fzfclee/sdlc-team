@@ -1,0 +1,44 @@
+schema_version: v0.6
+contract: process_change
+required:
+  - change_id
+  - fingerprint
+  - problem_statement
+  - root_cause
+  - evidence_references
+  - affected_assets
+  - change_class
+  - proposed_change
+  - expected_benefit
+  - owner
+  - status
+  - verification_plan
+  - next_review
+fields:
+  change_id: string
+  fingerprint: string
+  problem_statement: string
+  root_cause: string
+  evidence_references: list[string]
+  affected_assets: list[string]
+  change_class: A_procedural_B_multi_role_C_human_reserved
+  proposed_change: string
+  expected_benefit: string
+  duplicate_of: string_or_null
+  related_changes: list[string]
+  recurrence_count: integer
+  owner: string
+  reviewers: list[string]
+  status: captured_triaged_under_review_accepted_implemented_pending_verification_verified_effective_verified_ineffective_rejected_duplicate_superseded_rolled_back_retired
+  implemented_version: string_or_null
+  implementation_references: list[string]
+  verification_plan: string
+  verification_evidence: list[string]
+  next_review: string
+  human_approval_required: boolean
+rules:
+  - search for an existing fingerprint before creating a change
+  - merge exact duplicates by adding evidence and recurrence
+  - do not equate implementation with effectiveness
+  - preserve history through status transitions rather than deletion
+  - require human approval for authority, Gate, production, privacy, security, legal, and material-cost changes
